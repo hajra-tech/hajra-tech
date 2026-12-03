@@ -1,6 +1,6 @@
 # Hi, I'm Hajra! 👋
 
-I am a Pre-Engineering graduate with a strong passion for **Computer Science, Programming, and Problem-Solving**. I enjoy turning real-world logic into working c++ programs.
+I am a High School Graduate (Pre-Engineering) with a strong passion for **Computer Science, Programming, and Problem-Solving**. I enjoy turning real-world logic into working c++ programs.
 
 ### 💻 Current Focus
 - 🌱 Mastering **C++** (Programming Fundamentals, OOP, and Data Structures)
