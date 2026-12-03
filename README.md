@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Hajra! 👋
 
-<!--
-**hajra-tech/hajra-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Pre-Engineering graduate with a strong passion for **Computer Science, Programming, and Problem-Solving**. I enjoy turning real-world logic into working c++ programs.
 
-Here are some ideas to get you started:
+### 💻 Current Focus
+- 🌱 Mastering **C++** (Programming Fundamentals, OOP, and Data Structures)
+- 🧠 Practicing algorithmic thinking and step-bystep logic building
+- 🛠️ Developing clean, console-based applications to solve real-world problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Languages & Tools
+![C++](https://shields.io)
+![Dev-c++](https://shields.io)
+![VS Code](https://shields.io)
+
+### Connect With Me
+- **Email:** hajra00254@gmail.com
