@@ -4,7 +4,7 @@ I am a Pre-Engineering graduate with a strong passion for **Computer Science, Pr
 
 ### 💻 Current Focus
 - 🌱 Mastering **C++** (Programming Fundamentals, OOP, and Data Structures)
-- 🧠 Practicing algorithmic thinking and step-bystep logic building
+- 🧠 Practicing algorithmic thinking and step-by-step logic building
 - 🛠️ Developing clean, console-based applications to solve real-world problems
 
 ### 🧰 Languages & Tools
